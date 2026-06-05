@@ -10,23 +10,23 @@ python conversor.py
 
 ## Funciones
 
-| Funcion | Que hace |
-|---|---|
-| `convertir_longitud(valor, origen, destino)` | Convierte entre km, m, cm, mm, mi, ft, in |
-| `convertir_peso(valor, origen, destino)` | Convierte entre kg, g, mg, lb, oz |
-| `convertir_temperatura(valor, origen, destino)` | Convierte entre Celsius, Fahrenheit y Kelvin |
-| `menu_longitud()` | Pide datos al usuario y muestra resultado de longitud |
-| `menu_peso()` | Pide datos al usuario y muestra resultado de peso |
-| `menu_temperatura()` | Pide datos al usuario y muestra resultado de temperatura |
-| `mostrar_menu()` | Imprime el menu principal |
-| `main()` | Controla el flujo principal en un bucle |
+| Funcion                                         | Que hace                                                 |
+| ----------------------------------------------- | -------------------------------------------------------- |
+| `convertir_longitud(valor, origen, destino)`    | Convierte entre km, m, cm, mm, mi, ft, in                |
+| `convertir_peso(valor, origen, destino)`        | Convierte entre kg, g, mg, lb, oz                        |
+| `convertir_temperatura(valor, origen, destino)` | Convierte entre Celsius, Fahrenheit y Kelvin             |
+| `menu_longitud()`                               | Pide datos al usuario y muestra resultado de longitud    |
+| `menu_peso()`                                   | Pide datos al usuario y muestra resultado de peso        |
+| `menu_temperatura()`                            | Pide datos al usuario y muestra resultado de temperatura |
+| `mostrar_menu()`                                | Imprime el menu principal                                |
+| `main()`                                        | Controla el flujo principal en un bucle                  |
 
 ## Unidades disponibles
 
-| Categoria | Unidades |
-|---|---|
-| Longitud | `km`, `m`, `cm`, `mm`, `mi`, `ft`, `in` |
-| Peso | `kg`, `g`, `mg`, `lb`, `oz` |
+| Categoria   | Unidades                                      |
+| ----------- | --------------------------------------------- |
+| Longitud    | `km`, `m`, `cm`, `mm`, `mi`, `ft`, `in`       |
+| Peso        | `kg`, `g`, `mg`, `lb`, `oz`                   |
 | Temperatura | `c` (Celsius), `f` (Fahrenheit), `k` (Kelvin) |
 
 ## Diagrama de flujo
